@@ -3,16 +3,25 @@
     {
       "bundleIdentifier": "com.ldjx.accountmanager",
       "developerName": "ldjx7",
-      "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.3.0/account-manager-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.4.2/account-manager-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kikyo-lab/sidestore-source/main/icon-com.ldjx.accountmanager.png",
       "localizedDescription": "叠号（multi-agent-account-manager）：多账号 Muse、Hark 与 Cue 隔离管理工具。iOS 无签名版，安装时由 SideStore 重签。",
       "name": "叠号",
-      "size": 6946906,
+      "size": 8346313,
       "subtitle": "多账号 Muse / Hark / Cue 隔离管理",
-      "version": "0.3.0",
-      "versionDate": "2026-12-01T10:40:26Z",
-      "versionDescription": "v0.3.0（官方原包）：原生协议直连——Muse 走 Noise 加密 WebSocket 协议、Hark 原生收发 + 浏览器 PKCE 登录、新增 Cue 平台；另有轻量单聊、群聊全端化、跨渠道代理池。官方 IPA SHA-256 已校验：6adc631f5fb11f5a6263c6055b1d5364d62519822c0347b4f9bd9b72449be256。SideStore 0.7.0 已支持中文名注册，本版起恢复官方原包，DieHao 改名版退役。",
+      "version": "0.4.2",
+      "versionDate": "2026-12-03T16:06:39Z",
+      "versionDescription": "v0.4.2（官方原包）：支持中英文界面切换；0.4 线二进制中新增豆包（doubao.com）端点，可能为新平台通道或预埋；最低系统降至 iOS 16.0。端点仍限于所管平台 + 作者同步中继 + GitHub，无遥测域名。官方 IPA SHA-256 已校验：80833b42b8911b1fb0f1cb022d96881fee2f3dd695e6c9913f3c3f638923237d。",
       "versions": [
+        {
+          "date": "2026-12-03T16:06:39Z",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.4.2/account-manager-ios-unsigned.ipa",
+          "localizedDescription": "v0.4.2 官方原包：中英文界面切换；0.4 线新增豆包端点；最低系统 iOS 16.0。",
+          "minOSVersion": "16.0",
+          "sha256": "80833b42b8911b1fb0f1cb022d96881fee2f3dd695e6c9913f3c3f638923237d",
+          "size": 8346313,
+          "version": "0.4.2"
+        },
         {
           "date": "2026-12-01T10:40:26Z",
           "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.3.0/account-manager-ios-unsigned.ipa",
