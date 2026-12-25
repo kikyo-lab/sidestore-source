@@ -3,16 +3,25 @@
     {
       "bundleIdentifier": "com.ldjx.accountmanager",
       "developerName": "ldjx7",
-      "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.4.2/account-manager-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.15/account-manager-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kikyo-lab/sidestore-source/main/icon-com.ldjx.accountmanager.png",
       "localizedDescription": "叠号（multi-agent-account-manager）：多账号 Muse、Hark 与 Cue 隔离管理工具。iOS 无签名版，安装时由 SideStore 重签。",
       "name": "叠号",
-      "size": 8346313,
+      "size": 23864133,
       "subtitle": "多账号 Muse / Hark / Cue 隔离管理",
-      "version": "0.4.2",
-      "versionDate": "2026-12-03T16:06:39Z",
-      "versionDescription": "v0.4.2（官方原包）：支持中英文界面切换；0.4 线二进制中新增豆包（doubao.com）端点，可能为新平台通道或预埋；最低系统降至 iOS 16.0。端点仍限于所管平台 + 作者同步中继 + GitHub，无遥测域名。官方 IPA SHA-256 已校验：80833b42b8911b1fb0f1cb022d96881fee2f3dd695e6c9913f3c3f638923237d。",
+      "version": "0.9.15",
+      "versionDate": "2026-12-25T05:43:17Z",
+      "versionDescription": "v0.9.15（官方原包，iOS 仅官方版）：自 v0.4.2 跨度更新——ChatGPT Dot/Cue 多角色、浏览器伴侣扩展、代理池云同步与动态轮换 IP、全局笔记本、内置大脑与本地/远程电脑操作、MCP 桥接、Liquid Glass 界面、SQLite 存储、文档提取、Pro 扩展钩子；0.9.1–0.9.15 为日更修复。官方版含官方服务地址 api.diehao.top（公告/赞助商/热更新）与可选使用统计（遥测默认关闭，见仓库 PRIVACY.md）；端点另含所管平台（Muse/Hark/Cue/ChatGPT/Gemini/豆包等）+ GitHub + IP 查询。官方 IPA SHA-256 已三方校验：d7e34161532aa4be97f8cdff46c242262e2d9ca6a7b374875debc1b8906156cf。",
       "versions": [
+        {
+          "date": "2026-12-25T05:43:17Z",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.15/account-manager-ios-unsigned.ipa",
+          "localizedDescription": "v0.9.15 官方原包：自 0.4.2 跨度更新，多角色/浏览器扩展/代理池云同步/内置大脑/MCP/Liquid Glass/SQLite/文档提取/Pro 钩子；官方服务 api.diehao.top，遥测默认关闭；最低系统 iOS 16.0。",
+          "minOSVersion": "16.0",
+          "sha256": "d7e34161532aa4be97f8cdff46c242262e2d9ca6a7b374875debc1b8906156cf",
+          "size": 23864133,
+          "version": "0.9.15"
+        },
         {
           "date": "2026-12-03T16:06:39Z",
           "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.4.2/account-manager-ios-unsigned.ipa",
